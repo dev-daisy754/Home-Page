@@ -1,0 +1,183 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header{
+    border-bottom: 2px solid hsl(0, 0%, 90%);
+  
+    padding: 20px 0px;
+}
+
+.container{
+    width: 90%;
+    
+    margin: 0 auto;
+    overflow: hidden;
+}
+
+.logo{
+    width: 10%;
+    float: left;
+    margin-left: 20px;
+}
+
+.logo img{
+    width: 100%;
+}
+
+.menu{
+    float: right;
+    width: 45%;
+}
+
+.menu ul{
+    float: right;
+    list-style: none;
+}
+.menu ul li{
+    display: inline-block;
+    margin-left: 10px 20px;
+}
+.menu ul li a{
+    text-decoration: none;
+    color: black;
+    font-size: 18px;
+    font-weight: 600;
+    gap: 1%;
+}
+
+.container2{
+    width: 55%;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.hero-text{
+    margin-top: 100px;
+}
+.hero-text h1{
+    font-size: 48px;
+    color: #000000;
+    font-weight: 700;
+
+}
+
+.hero-text h2{
+    font-size: 48px;
+    color: #0C66FF;
+    font-weight: 700;
+
+}
+
+.hero-text p{
+    font-size: 18px;
+    color: #4B5F78;
+    line-height: 1.6em;
+}
+
+.hero-img{
+    width: 75%;
+    margin: 0 auto;
+      margin-top: 100px;
+}
+
+.success{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 80px;
+    gap: 42px;
+}
+
+.success .s_left{
+    text-align: right;
+}
+
+.success .s_left h3{
+    font-size: 40px;
+    color: #e84118;
+    font-weight: 900;
+    margin-bottom: 10px;
+
+}
+
+.success .s_left p{
+   font-size: 20px;
+   color: oklch(50.561% 0.05248 257.632);
+   line-height: 1.6em;
+   
+  
+}
+
+.success .s_right{
+    text-align: left;
+}
+
+.success .s_right h1{
+    font-size: 40px;
+    color: #0C66FF;
+    font-weight: 900;
+    margin-bottom: 20px;
+}
+
+.container3{
+    width: 80%;
+    margin: 0 auto;
+    margin: 100px 0px;
+    display: flex;
+    padding: 50px 0px;
+    gap: 50px;
+}
+
+.card{
+    width: 33.33%;
+    text-align: left;
+    height: 400px;
+    background-color: #FEEBED;
+    padding: 50px 20px;
+}
+.card img{
+    width: 100%;
+    display: block;
+    margin: auto;
+}
+
+
+.card h3{
+    font-size: 24px;
+    color: #4B5F78;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.card p{
+    font-size: 16px;
+    color: #4B5F78;
+    line-height: 1,6;
+}
+
+
+ 
+footer{
+    background-color: #0C66FF;
+    padding: 20px 0px;
+    text-align: center;
+    color:#FEEBED
+}
+
+footer p{
+    font-size: 18px;
+    font-weight: 500;
+}
+
+footer p a{
+    color: white;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+footer p a:hover{
+    color: rgb(22, 119, 87);
+}
+   
